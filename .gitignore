@@ -1,0 +1,7 @@
+blockzero-pool/
+node_modules/
+.DS_Store
+data/
+*.log
+*xmrig-fork/xmrig/
+mac-run.sh

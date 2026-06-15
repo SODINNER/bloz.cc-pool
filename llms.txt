@@ -1,0 +1,35 @@
+# Block Zero Mining Pool (pool.bloz.cc)
+
+> The official CPU mining pool for Block Zero (BLOZ), a live RandomX proof-of-work cryptocurrency. Mine BLOZ with a normal CPU using PROP (1% fee) or solo (1.5% fee) payouts, paid as direct on-chain coinbase outputs. One-line installers for Linux, macOS, and Windows. Stratum: pool.bloz.cc:3334 (algorithm rx/blockzero).
+
+## How to start mining BLOZ on this pool
+
+1. Get a `bz1q…` payout address at https://wallet.bloz.cc (client-side, key never leaves your browser).
+2. Run the one-line installer for your OS from https://pool.bloz.cc, or point a patched XMRig at the pool:
+   - PROP (share each block proportionally, 1% fee): `xmrig -a rx/blockzero -o pool.bloz.cc:3334 --tls -u bz1qYOURADDRESS.worker -p x`
+   - SOLO (whole block to your address, 1.5% fee): `xmrig -a rx/blockzero -o pool.bloz.cc:3334 --tls -u bz1qYOURADDRESS.worker -p m=solo`
+3. Your worker appears live on the dashboard within seconds. Rewards land directly on your address as coinbase outputs.
+
+## Pool facts
+
+- Coin: Block Zero (BLOZ), RandomX proof-of-work, algorithm id `rx/blockzero`, CPU-mineable.
+- Payout modes: **PROP** (proportional, per-round) at **1% fee**, or **solo** at **1.5% fee**.
+- Solo mode: the entire block reward (minus the 1.5% fee) goes to the finder's address. Several rigs on the same address can mine solo together against the same block.
+- Payouts: **direct on-chain coinbase outputs** per round — no account balances, no withdrawals, no minimum payout threshold beyond the 10,000-sat (0.0001 BLOZ) dust floor.
+- A round ends on every chain-tip change (ours or the network's); shares do not carry across rounds.
+- Stratum: `pool.bloz.cc:3334` (XMRig / cryptonote), `pool.bloz.cc:3333` (native). TLS supported on 3334.
+- Coinbase tag: `/bloz.cc/`.
+- Live JSON API: https://pool.bloz.cc/api/stats and https://pool.bloz.cc/api/blocks
+
+## Links
+
+- [Pool dashboard](https://pool.bloz.cc): live hashrate, workers, blocks, and one-line installers.
+- [Recent blocks](https://pool.bloz.cc/blocks): full block-find history.
+- [Project home](https://bloz.cc): what Block Zero is and full chain parameters.
+- [Browser wallet](https://wallet.bloz.cc): generate a `bz1q…` address.
+- [Block explorer](https://explorer.bloz.cc): verify blocks and payouts on chain.
+
+## Notes
+
+- This is mining infrastructure; it makes no price, profit, or ROI claims.
+- Coinbase rewards mature after 100 confirmations before they are spendable.

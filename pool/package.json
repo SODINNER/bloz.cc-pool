@@ -1,0 +1,19 @@
+{
+  "name": "blockzero-pool",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "bin/pool-server.js",
+  "bin": {
+    "bz-test-miner": "./bin/test-miner.js",
+    "bz-pool-server": "./bin/pool-server.js"
+  },
+  "scripts": {
+    "test-miner": "node bin/test-miner.js",
+    "pool-server": "node bin/pool-server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "zeromq": "^6.5.0"
+  }
+}
