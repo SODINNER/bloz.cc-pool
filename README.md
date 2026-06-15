@@ -21,13 +21,6 @@ proof-of-work chain:
 - Native stratum: `pool.bloz.cc:3333`
 - JSON API: `https://pool.bloz.cc/api/stats`
 
-## Repository name
-
-Recommended GitHub repository name: **`bloz.cc-pool`**.
-
-The live package in `pool/package.json` is still named `blockzero-pool`;
-publish this repository under `bloz.cc-pool` on GitHub.
-
 ## Mining modes
 
 - **PROP**: proportional per-round payouts, 1% fee.
@@ -127,18 +120,3 @@ header layout.
 - `xmrig-fork/`: patched miner source / integration notes.
 - `robots.txt`, `sitemap.xml`, `llms.txt`: crawler and AI/search artifacts
   served by `pool.bloz.cc`.
-
-## Publish checklist
-
-Before pushing to GitHub:
-
-- Commit `pool/package-lock.json` together with `pool/package.json`.
-- Do not commit `pool/node_modules/`, runtime data, logs, or local RPC config.
-- Verify installer URLs still point at `https://pool.bloz.cc`.
-- Verify the pool tag stays `/bloz.cc/`.
-- Add a license only after the owner has decided the intended public license.
-
-## License
-
-No standalone license has been selected for the bloz.cc pool repository yet.
-The owner should add a `LICENSE` file before or during public release.
